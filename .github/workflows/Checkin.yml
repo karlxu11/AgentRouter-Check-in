@@ -1,14 +1,6 @@
 name: Ayrouter Daily Check-in
 
 on:
-  # ==========================================
-  # 每天北京时间 06:45 执行
-  # GitHub Actions 使用 UTC
-  # 北京时间 06:45 = UTC 22:45（前一天）
-  # ==========================================
-  schedule:
-    - cron: '45 22 * * *'
-
   #repository_dispatch:
    # types: [cron-trigger]
     
